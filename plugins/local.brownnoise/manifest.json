@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "local.brownnoise",
+  "name": "Brown Noise",
+  "version": "1.1.0",
+  "author": "Local Omarchy user",
+  "license": "MIT",
+  "description": "Speel het geluid van brownnoise.com op de Roksan in de woonkamer.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {"barWidget": "BarWidget.qml"},
+  "barWidget": {
+    "displayName": "Brown Noise",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

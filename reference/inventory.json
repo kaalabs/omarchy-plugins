@@ -1,0 +1,35 @@
+{
+  "omarchy": "4.6.0-1",
+  "plugins": [
+    {
+      "id": "local.anp-journaal",
+      "name": "Radio Journaal",
+      "version": "1.7.0",
+      "author": "Local Omarchy user"
+    },
+    {
+      "id": "local.brownnoise",
+      "name": "Brown Noise",
+      "version": "1.1.0",
+      "author": "Local Omarchy user"
+    },
+    {
+      "id": "local.roksan-radio",
+      "name": "Roksan Radio",
+      "version": "1.0.0",
+      "author": "Local Omarchy user"
+    },
+    {
+      "id": "miguel.cliamp-nowplaying",
+      "name": "Cliamp Now Playing",
+      "version": "1.0.0",
+      "author": "Miguel"
+    },
+    {
+      "id": "omamail",
+      "name": "Omamail",
+      "version": "0.6.0",
+      "author": "Jason Lee <huacnlee@gmail.com>"
+    }
+  ]
+}

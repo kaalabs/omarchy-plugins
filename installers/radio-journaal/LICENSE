@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 ANP Journaal plugin contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This license covers plugin code only, not ANP/538 audio, branding, or feeds.
+The plugin is not affiliated with or endorsed by ANP, Radio 538, or Omarchy.
+
+Bundled harp alarm: original arrangement rendered from CC0 harp recordings in
+VS Chamber Orchestra 2: Community Edition, by Versilian Studios / Sam Gossner
+and Ivy Audio / Simon Dalzell; sample cutting by Elan Hickler / Soundemote.
+Source: https://github.com/sgossner/VSCO-2-CE
+Homepage: https://vis.versilstudios.com/vsco-community.html
+Sample license: https://creativecommons.org/publicdomain/zero/1.0/
+The YouTube reference recording and melody are not included.
+
+The personalized Dutch greeting recordings were synthesized with Microsoft's
+nl-NL-FennaNeural voice via the Edge speech service from user-provided text.
+They are synthetic speech, not recordings of Caroline or Remco, and are separate
+from the CC0 harp samples and the MIT-licensed plugin code.

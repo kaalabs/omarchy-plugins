@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "local.roksan-radio",
+  "name": "Roksan Radio",
+  "version": "1.0.0",
+  "author": "Local Omarchy user",
+  "license": "MIT",
+  "description": "Play BluOS radio favourites on Roksan - Woonkamer, with transport and volume controls.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {"barWidget": "BarWidget.qml"},
+  "barWidget": {
+    "displayName": "Roksan Radio",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

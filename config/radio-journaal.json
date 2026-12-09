@@ -1,0 +1,12 @@
+{
+  "source": "npo-radio1",
+  "feed_url": "https://omny.fm/shows/538-anp/playlists/podcast.rss",
+  "npo_latest_url": "https://www.nporadio1.nl/api/latestNews",
+  "output": "soundbar",
+  "alarm_enabled": false,
+  "alarm_time": "15:10",
+  "max_age_minutes": 120,
+  "volume": 80,
+  "notifications": true,
+  "network_timeout": 15
+}

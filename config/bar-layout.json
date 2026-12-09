@@ -1,0 +1,111 @@
+{
+  "center": [
+    {
+      "format": "dddd HH:mm",
+      "formatAlt": "d MMMM 'W'ww yyyy",
+      "id": "omarchy.clock",
+      "verticalFormat": "HH\n—\nmm"
+    }
+  ],
+  "centerBegin": [
+    {
+      "id": "omarchy.indicators"
+    }
+  ],
+  "centerEnd": [
+    {
+      "cities": [
+        {
+          "name": "Amsterdam",
+          "zone": "Europe/Amsterdam"
+        },
+        {
+          "name": "Dubai",
+          "zone": "Asia/Dubai"
+        },
+        {
+          "name": "Tokyo",
+          "zone": "Asia/Tokyo"
+        },
+        {
+          "name": "Los Angeles",
+          "zone": "America/Los_Angeles"
+        },
+        {
+          "name": "New York",
+          "zone": "America/New_York"
+        }
+      ],
+      "id": "omarchy.elsewhen"
+    },
+    {
+      "id": "omarchy.weather"
+    },
+    {
+      "id": "omarchy.system-update"
+    }
+  ],
+  "left": [
+    {
+      "id": "omarchy.menu"
+    },
+    {
+      "id": "omarchy.workspaces"
+    }
+  ],
+  "right": [
+    {
+      "id": "omarchy.tray"
+    },
+    {
+      "id": "omarchy.keyboard-layout"
+    },
+    {
+      "id": "omarchy.tailscale"
+    },
+    {
+      "defaultQuery": "in:inbox",
+      "heavyMessageRendering": "Always render",
+      "id": "omamail",
+      "maxMessages": 25,
+      "notifyNewMail": "On",
+      "oauthPort": 9481,
+      "refreshIntervalSec": 120,
+      "undoSendSeconds": 10
+    },
+    {
+      "id": "miguel.cliamp-nowplaying"
+    },
+    {
+      "id": "local.anp-journaal"
+    },
+    {
+      "id": "local.roksan-radio"
+    },
+    {
+      "id": "local.brownnoise"
+    },
+    {
+      "id": "omarchy.agents"
+    },
+    {
+      "id": "omarchy.bluetooth"
+    },
+    {
+      "id": "omarchy.network"
+    },
+    {
+      "id": "omarchy.mv7plus"
+    },
+    {
+      "id": "omarchy.audio"
+    },
+    {
+      "id": "omarchy.monitor"
+    },
+    {
+      "id": "omarchy.power"
+    }
+  ],
+  "tray": []
+}

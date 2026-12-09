@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "local.anp-journaal",
+  "name": "Radio Journaal",
+  "version": "1.7.0",
+  "author": "Local Omarchy user",
+  "license": "MIT",
+  "description": "ANP or NPO Radio 1 news on Computer, Roksan - Woonkamer, or De soundbar, with an optional daily alarm clock and unplayed-news indicator.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {"barWidget": "BarWidget.qml"},
+  "barWidget": {
+    "displayName": "Radio Journaal",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
