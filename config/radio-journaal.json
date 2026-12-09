@@ -4,7 +4,7 @@
   "npo_latest_url": "https://www.nporadio1.nl/api/latestNews",
   "output": "soundbar",
   "alarm_enabled": false,
-  "alarm_time": "15:10",
+  "alarm_time": "16:24",
   "max_age_minutes": 120,
   "volume": 80,
   "notifications": true,
